@@ -14,6 +14,10 @@ On a phone, try **Reading list**. Filter by branch, suggested level, format or r
 
 ![Searching for SEO and opening an article](docs/search-demo.gif)
 
+## Visual examples
+
+[![Visual examples gallery with LEGO Replay, Volkswagen ads, FC Barcelona shirts and market research videos](docs/visual-examples.png)](https://yoseabe.github.io/marketing-map/examples.html)
+
 ## Help improve the guide
 
 Open **Improve this page** on any article. Suggestions go to GitHub for review. No coding is required. See the [contribution guide](CONTRIBUTING.md), [community expectations](CODE_OF_CONDUCT.md) and [open issues](https://github.com/yoseabe/marketing-map/issues).
