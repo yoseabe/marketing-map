@@ -4,7 +4,7 @@
 
 A zoomable tree connecting **10 branches, 66 topics and 265 practices**. Each of the 342 articles explains a decision, illustrates it with a real example and links to supporting evidence. The visual index covers 182 articles.
 
-[![A zoomed section of the marketing research tree](docs/map.png)](https://yoseabe.github.io/marketing-map/#quantitative-research)
+[![Full marketing map showing all ten branches, topics and practices](docs/map.png)](https://yoseabe.github.io/marketing-map/)
 
 ## Find something useful
 
