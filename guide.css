@@ -58,3 +58,11 @@ figcaption a{font-weight:650}
 .preview.image img{width:auto;max-width:100%;margin:auto}
 .preview.image{background:#f5f5f3;border-radius:6px}
 .preview.image:hover{outline:2px solid #ffc52d}
+details{margin:0 0 18px;font-size:15px}
+summary{cursor:pointer;background:#ffd05c;padding:10px;border-radius:6px;font-weight:650}
+details a{display:block;padding:9px 0}
+.credit{font-size:14px;color:#625f53}
+@media(max-width:740px){article>aside{margin-top:0}nav a{padding:6px 0}li a{min-height:44px}}
+.tools{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:14px}
+.tools button{cursor:pointer;background:white;color:inherit;border:1px solid #aaa;border-radius:7px;font:inherit;padding:8px 12px}
+.tools button[aria-pressed=true]{background:#ffd05c}

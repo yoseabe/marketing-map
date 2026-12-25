@@ -7,18 +7,25 @@
 <header>
 <h1><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" fill="white" stroke="currentColor" stroke-width="1.7"><path d="M16 9v7M5 22v-6h22v6M16 16v6"/><rect x="9" y="2" width="14" height="9" rx="2" fill="#ffce55"/><rect x="1" y="22" width="8" height="7" rx="1"/><rect x="12" y="22" width="8" height="7" rx="1"/><rect x="23" y="22" width="8" height="7" rx="1"/></svg>The map of marketing</h1>
 <a class="browse" href="examples.html">Visual examples</a>
-<div class="finder"><input type="search" aria-label="Find a page" placeholder="Find a page…" autocomplete="off"><div id="results" hidden></div></div>
-<span>Click to read · Drag to pan · Scroll to zoom</span>
+<div class="finder"><input type="search" aria-label="Find a page" placeholder="Search topics, brands, SEO…" autocomplete="off"><div id="results" hidden></div></div>
+<button id="read" aria-controls="reader" aria-expanded="false">Reading list</button>
+<a class="browse" href="https://github.com/yoseabe/marketing-map">GitHub ↗</a>
 <nav aria-label="Map controls">
 <button id="out" aria-label="Zoom out">−</button>
 <output aria-label="Zoom relative to full map">100%</output>
 <button id="in" aria-label="Zoom in">+</button>
 <button id="fit"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" fill="none" aria-hidden="true"><path d="M1 6V1h5m4 0h5v5m0 4v5h-5m-4 0H1v-5"/></svg>Fit map</button>
-</nav>
+<button id="full" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button></nav>
 </header>
+<section id="reader" hidden>
+<div class="filters"><select aria-label="Branch" id="branch"><option value="">All branches</option></select>
+<select aria-label="Difficulty" id="level"><option value="">Any level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<select aria-label="Format" id="format"><option value="">All formats</option><option value="image">Images</option><option value="video">Video</option></select>
+<select aria-label="Reading status" id="status"><option value="">All articles</option><option value="saved">Saved</option><option value="read">Visited</option><option value="new">Unvisited</option></select></div>
+<p id="progress" aria-live="polite"></p><div id="entries"></div></section>
 <main id="panel">
 <svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="Marketing tree. Use arrow keys to pan, plus and minus to zoom, and zero to fit." tabindex="0"></svg>
-</main>
+<canvas id="mini" aria-label="Map position" width="144" height="100" hidden></canvas></main>
 <script type="text/plain" id="source">
 Market research & insight
 Market sizing | Define the category and geography / Count eligible buyers / Estimate annual spend per buyer / Separate total, reachable and realistically obtainable demand
@@ -107,5 +114,6 @@ Governance | Document consent and preferences / Limit access to customer data / 
 Team operations | Assign campaign owners / Manage production deadlines / Reconcile budget and actual spend / Record lessons after each launch
 </script>
 <script src="links.js"></script>
+<script src="search.js"></script>
 <script src="map.js"></script>
 </html>

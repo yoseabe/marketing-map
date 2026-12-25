@@ -1,22 +1,43 @@
-# The map of marketing
+# The Map of Marketing
 
-Open [index.html](index.html) in a browser. Click any node or search by title. Drag to move the tree, scroll or pinch to zoom and use Fit map to reset. The [reading guide](guide/marketing.html) is also accessible without JavaScript.
+[Explore the live map](https://yoseabe.github.io/marketing-map/) · [Reading list](https://yoseabe.github.io/marketing-map/#read) · [Visual examples](https://yoseabe.github.io/marketing-map/examples.html) · [Contribute](CONTRIBUTING.md)
 
-All 342 articles work offline. Every page includes an explanation, practical guidance and its own real-world example. The first source on each page documents the example. Some organizations appear more than once for different campaigns, products, research findings or workflows. Calculations and suggested applications are illustrative unless attributed. External sources, images and video require internet access.
+A zoomable tree connecting **10 branches, 66 topics and 265 practices**. Each of the 342 articles explains a decision, illustrates it with a real example and links to supporting evidence. The visual index covers 182 articles.
 
-## Editing the site
+[![A zoomed section of the marketing research tree](docs/map.png)](https://yoseabe.github.io/marketing-map/#quantitative-research)
 
-The order follows [marketing.txt](marketing.txt). Separate fields with vertical bars and source keys with spaces.
+## Find something useful
 
-- [Guide](content/guide.txt) has one line per node, starting with the root. Root, branch and topic lines contain the introduction, case and source keys. Practice lines contain an introduction and optional supporting sources.
-- [Branch guidance](content/branches.txt) starts with the root, followed by the ten branches. [Topic guidance](content/decisions.txt) and [discussion questions](content/questions.txt) follow the 66 topics. Each topic has one question per practice.
-- [Practice files](content/practices/) are numbered by branch. Within each file, separate topics with a blank line. Each practice line contains its exact title, source keys, practical explanation and example.
-- [Sources](content/sources.txt) and [additional references](content/references.txt) record the source key, display label and URL without the HTTPS prefix. Research date was 25 December 2026.
+Search for SEO, CAC or a company like Duolingo. Drag to pan, pinch or scroll to zoom, or use the arrow keys, plus, minus and zero. Click the minimap to reposition. Use **Locate on map** from an article to share a focused view.
 
-Run `python3 build.py` from this folder to regenerate the guide, links and embedded map data. The generator requires Python 3.10 or later and uses only the standard library. It checks practice titles, article counts, source keys, example text and primary URL uniqueness. It does not check live external availability. [Archive](archive/) holds earlier designs.
+On a phone, try **Reading list**. Filter by branch, suggested level, format or reading status. Stars and visit history stay in local browser storage where available. A visit records opening a page, not mastery.
 
-## Visual examples
+![Searching for SEO and opening an article](docs/search.gif)
 
-[Visual examples](examples.html) links directly to the media on 182 pages. The [media list](content/media.json) uses the primary source key of each example. Each item records its type, URL or YouTube ID, and caption. [Posters](content/posters.json) supply the initial frame for hosted video players. Run the same build command after edits.
+## Help improve the guide
 
-The [local screenshots](media/) show public pages from the corresponding primary sources on 25 December 2026. Other images and videos are hosted externally and require internet access. YouTube previews open the video on YouTube. Some supporting tutorials come from independent presenters, identified in their captions.
+Open **Improve this page** on any article. Suggestions go to GitHub for review. No coding is required. See the [contribution guide](CONTRIBUTING.md), [community expectations](CODE_OF_CONDUCT.md) and [open issues](https://github.com/yoseabe/marketing-map/issues).
+
+This AI-assisted guide is a work in progress. Read the [source review](docs/review.md). Published company results are specific to their circumstances. Practice calculations are illustrative unless attributed.
+
+## Run locally
+
+Download the repository and open index.html. The articles work offline. Media and external references require internet access. To rebuild with Python 3.10 or later, from the project directory run
+
+```sh
+python3 build.py
+python3 check.py
+```
+
+No dependencies are required. The optional `python3 check.py --external` probes external URLs. Some sites reject automated requests. GitHub Actions checks contributions and runs an external check weekly.
+
+## Roadmap
+
+- [x] Individual Markdown articles, search, reading filters and contribution tools
+- [ ] Independent reviews of each branch and improved accessible media descriptions
+- [ ] Guided paths for launching a product and winning first customers
+- [ ] Translations and reviewer credits
+
+## Contributors and reuse
+
+Created by [yoseabe](https://github.com/yoseabe) with [community contributors](https://github.com/yoseabe/marketing-map/graphs/contributors). Software is [MIT](LICENSE). Original educational text is [CC BY 4.0](CONTENT-LICENSE.md). [Third-party media](docs/media.md) is excluded.

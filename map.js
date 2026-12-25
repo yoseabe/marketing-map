@@ -94,6 +94,18 @@ function render(){
   cx=Math.min(W+w*.4,Math.max(-w*.4,cx));
   cy=Math.min(H+h*.4,Math.max(-h*.4,cy));
   map.setAttribute('viewBox',[cx-w/2,cy-h/2,w,h].join(' '));
+  const mini=document.querySelector('#mini');
+  mini.hidden=zoom<=1.05;
+  if(!mini.hidden){
+    const c=mini.getContext('2d');
+    c.clearRect(0,0,144,100);
+    c.fillStyle='#ccc';
+    data.forEach((b,i)=>c.fillRect(144*i/data.length,8,115/data.length,88*b.topics.length/Math.max(...data.map(x=>x.topics.length))));
+    c.fillStyle='#ffc52d99';
+    c.strokeStyle='#191917';
+    const bounds=[144*(cx-w/2)/W,100*(cy-h/2)/H,144*w/W,100*h/H];
+    c.fillRect(...bounds);c.strokeRect(...bounds);
+  }
   output.value=Math.round(zoom*100)+'%';
 }
 function resize(){width=map.clientWidth;height=map.clientHeight;if(width&&height)render();}
@@ -164,18 +176,29 @@ document.addEventListener('keydown',e=>{
 
 const input=document.querySelector('input');
 const results=document.querySelector('#results');
+const aliases={seo:'search engine optimization',cac:'acquisition cost',cpc:'cost per click',ltv:'lifetime',clv:'lifetime',cro:'conversion',ppc:'paid search',roas:'return on ad spend',crm:'customer records',pr:'public relations',kpi:'metric',b2b:'business sales',ga4:'google analytics',sem:'paid search'};
+const normalize=text=>text.toLowerCase().replace(/[^a-z0-9é]+/g,' ').trim();
+const corpus=searchData.map(row=>normalize(row[1]));
 function search(){
   results.replaceChildren();
-  const terms=input.value.toLowerCase().trim().split(/\s+/);
-  const found=guidePages.filter(([name])=>terms.every(t=>name.toLowerCase().includes(t)));
-  for(const [name,url] of found.slice(0,12)){
+  const query=normalize(input.value);
+  const expanded=aliases[query]||query;
+  const terms=expanded.split(' ');
+  const found=guidePages.map(([name,url],i)=>{
+    const title=normalize(name);
+    const score=query==='cac'&&searchData[i][0]==='divide-acquisition-spend-by-new-customers'?-1:title===expanded?0:title.includes(expanded)?1:
+      terms.every(t=>title.includes(t))?2:
+      terms.every(t=>(' '+title+' '+corpus[i]).includes(' '+t))?3:4;
+    return [name,url,score];
+  }).filter(row=>row[2]<4).sort((a,b)=>a[2]-b[2]);
+  for(const [name,url] of found){
     const a=document.createElement('a');
     a.textContent=name;
     a.href=url;
     results.append(a);
   }
   if(!found.length)results.textContent='No matching pages';
-  results.hidden=false;
+  results.hidden=!query;results.scrollTop=0;
 }
 input.addEventListener('input',search);
 input.onfocus=search;
@@ -189,3 +212,75 @@ finder.addEventListener('keydown',e=>{
   if(e.key==='Escape'){input.blur();results.hidden=true;map.focus();}
 });
 window.addEventListener('pageshow',()=>{results.hidden=true;input.blur();});
+
+const full=document.querySelector('#full');
+full.hidden=!document.fullscreenEnabled;
+full.onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+document.querySelector('#mini').onclick=e=>{
+  const r=e.currentTarget.getBoundingClientRect();
+  cx=W*(e.clientX-r.left)/r.width;
+  cy=H*(e.clientY-r.top)/r.height;
+  render();
+};
+
+const reader=document.querySelector('#reader');
+const readButton=document.querySelector('#read');
+const branch=document.querySelector('#branch');
+const owners=new Map();
+for(const b of data){
+  branch.add(new Option(b.name,b.name));
+  owners.set(b.name,b.name);
+  for(const t of b.topics)for(const label of [t.label,...t.items])owners.set(label,b.name);
+}
+function stored(type,id){
+  try{return localStorage.getItem(type+':'+id)==='1';}catch{return false;}
+}
+function listPages(){
+  const list=document.querySelector('#entries');
+  list.replaceChildren();
+  let visited=0,last;
+  const level=document.querySelector('#level').value;
+  const format=document.querySelector('#format').value;
+  const status=document.querySelector('#status').value;
+  guidePages.forEach(([name,url],i)=>{
+    const [id,,difficulty,media]=searchData[i];
+    const owner=owners.get(name)||'Start here';
+    const read=stored('read',id),saved=stored('saved',id);
+    visited+=Number(read);
+    if(branch.value && owner!==branch.value || level && difficulty!==level)return;
+    if(format && !media.includes(format) && !(format==='video' && media.includes('youtube')))return;
+    if(status==='read'&&!read || status==='new'&&read || status==='saved'&&!saved)return;
+    if(last!==owner){
+      const h=document.createElement('h2');h.textContent=owner;list.append(h);last=owner;
+    }
+    const a=document.createElement('a');
+    a.href=url;
+    a.textContent=(saved?'★ ':'')+(read?'✓ ':'')+name;
+    list.append(a);
+  });
+  document.querySelector('#progress').textContent=list.querySelectorAll('a').length+' matching · '+visited+' of '+guidePages.length+' visited on this device';
+}
+reader.onchange=listPages;
+function setReader(on){
+  reader.hidden=!on;
+  document.querySelector('#panel').style.display=on?'none':'';
+  document.querySelector('nav').style.display=on?'none':'';
+  readButton.textContent=on?'Show tree':'Reading list';
+  readButton.setAttribute('aria-expanded',String(on));
+  if(on)listPages();else resize();
+}
+readButton.onclick=()=>{location.hash=reader.hidden?'read':'';};
+function followHash(){
+  const id=location.hash.slice(1);
+  setReader(id==='read');
+  const i=searchData.findIndex(row=>row[0]===id);
+  if(i<0)return;
+  const group=map.querySelectorAll('a')[i];
+  const r=group.getBBox();
+  cx=r.x+r.width/2;cy=r.y+r.height/2;
+  zoom=Math.min(32,width*.8/r.width/Math.min(width/(W+24),height/(H+24)),1.6/Math.min(width/(W+24),height/(H+24)));
+  render();
+}
+window.addEventListener('hashchange',followHash);
+window.addEventListener('pageshow',()=>{if(!reader.hidden)listPages();});
+followHash();

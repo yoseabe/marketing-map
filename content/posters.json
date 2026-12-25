@@ -1,9 +1,9 @@
 {
-  "rootcase": "https://www.lego.com/cdn/cs/sustainability/assets/blt3150fd9d231fb81b/stats_boxes.jpg?width=800&quality=85&crop=1:1",
-  "size": "https://a.slack-edge.com/522d799/marketing/img/nav/feature-template-nav.png",
-  "demo": "https://www.apple.com/newsroom/images/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/article/Apple-Vision-Pro-availability-customer-demo-02_big.jpg.large.jpg",
-  "expo": "https://images.ctfassets.net/3njn2qm7rrbs/X7aLvnujYMKxUcULHXYep/3ebf7e94260b831b474dd0230282c558/share-card.png?w=1200&fm=webp&q=85",
-  "onboard": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/01-channels@2x.jpg",
-  "mtech": "https://images.ctfassets.net/lzny33ho1g45/6YKbXsfGQnIeuuZmhDmBjM/7d79bb709c725b99ee752684e2cc72a5/Untitled__Blog_Banner_.png",
-  "ops": "https://www.hubspot.com/hs-fs/hubfs/MH_MarketingStudio_Insight_EN_NoBG%20(2).png?width=2000&height=2000&name=MH_MarketingStudio_Insight_EN_NoBG%20(2).png"
+  "marketing": "https://www.lego.com/cdn/cs/sustainability/assets/blt3150fd9d231fb81b/stats_boxes.jpg?width=800&quality=85&crop=1:1",
+  "group-by-needs-or-use-case": "https://a.slack-edge.com/522d799/marketing/img/nav/feature-template-nav.png",
+  "prepare-demos-and-sales-material": "https://www.apple.com/newsroom/images/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/article/Apple-Vision-Pro-availability-customer-demo-02_big.jpg.large.jpg",
+  "trade-shows": "https://images.ctfassets.net/3njn2qm7rrbs/X7aLvnujYMKxUcULHXYep/3ebf7e94260b831b474dd0230282c558/share-card.png?w=1200&fm=webp&q=85",
+  "guide-users-to-a-first-success": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/01-channels@2x.jpg",
+  "marketing-technology": "https://images.ctfassets.net/lzny33ho1g45/6YKbXsfGQnIeuuZmhDmBjM/7d79bb709c725b99ee752684e2cc72a5/Untitled__Blog_Banner_.png",
+  "team-operations": "https://www.hubspot.com/hs-fs/hubfs/MH_MarketingStudio_Insight_EN_NoBG%20(2).png?width=2000&height=2000&name=MH_MarketingStudio_Insight_EN_NoBG%20(2).png"
 }
