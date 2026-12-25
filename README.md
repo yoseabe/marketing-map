@@ -12,7 +12,7 @@ Search for SEO, CAC or a company like Duolingo. Drag to pan, pinch or scroll to 
 
 On a phone, try **Reading list**. Filter by branch, suggested level, format or reading status. Stars and visit history stay in local browser storage where available. A visit records opening a page, not mastery.
 
-![Searching for SEO and opening an article](docs/search.gif)
+![Searching for SEO and opening an article](docs/search-demo.gif)
 
 ## Help improve the guide
 
