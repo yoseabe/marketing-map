@@ -1,0 +1,61 @@
+super|First Round Review · Superhuman’s founder on measuring product fit|review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/
+census|US Census Bureau · County Business Patterns|www.census.gov/programs-surveys/cbp.html
+yc|Y Combinator · How to Talk to Users|www.youtube.com/watch?v=z1iF1c8w5Lg
+pew|Pew Research Center · Survey design|www.pewresearch.org/writing-survey-questions/
+compare|Dropbox · Google Drive comparison|www.dropbox.com/compare/google-drive
+trends|Google · Frightgeist|blog.google/products-and-platforms/products/search/frightgeist-halloween-trends-2026/
+iphone|Apple · Compare iPhone models|www.apple.com/iphone/compare/
+edu|Figma · Education|www.figma.com/education/
+atlas|Stripe · Atlas|stripe.com/atlas
+jam|Figma · FigJam|www.figma.com/figjam/
+pos|Shopify · Point of Sale|www.shopify.com/pos
+retail|REI · Seattle flagship|www.rei.com/stores/seattle
+product|Patagonia · Repairs|www.patagonia.com/repairs/
+bundle|Apple · Apple One|www.apple.com/apple-one/
+pricing|Shopify · Plan comparison|www.shopify.com/pricing
+stripe|Stripe · Pricing|stripe.com/pricing
+launch|Shopify · Winter ’25 Edition|www.shopify.com/editions/winter2025
+care|Apple · Genius Bar|www.apple.com/retail/geniusbar/
+brand|Mailchimp · Brand assets|mailchimp.com/about/brand-assets/
+voice|Mailchimp · Voice and tone|styleguide.mailchimp.com/voice-and-tone/
+film|Airbnb · Made Possible by Hosts|news.airbnb.com/made-possible-by-hosts-2/
+pat|Patagonia · Founder letter on ownership|www.patagonia.com/ownership/
+hike|REI · Hiking for beginners|www.rei.com/learn/expert-advice/hiking-for-beginners.html
+guide|Shopify · Starting an online store|www.shopify.com/blog/how-to-start-an-online-store
+calc|Shopify · Profit margin calculator|www.shopify.com/tools/profit-margin-calculator
+forum|Shopify · Community|community.shopify.com/
+social|TikTok for Business · Nutralie|ads.tiktok.com/business/en-US/inspiration/nutralie-tiktok-success-story
+wrap|Spotify Newsroom · 2025 Wrapped campaign|newsroom.spotify.com/2025-12-03/wrapped-marketing-campaign/
+search|Google Ads · Negative keywords|support.google.com/google-ads/answer/2453972
+target|Google Ads · Visitor segments|support.google.com/google-ads/answer/2472738
+press|Apple · Newsroom|www.apple.com/newsroom/
+collab|Shopify · Collabs|www.shopify.com/collabs
+affiliate|Shopify · Affiliate program|www.shopify.com/affiliates
+events|REI · Classes and events|www.rei.com/events
+expo|Stripe · Sessions|stripe.com/sessions
+partners|Shopify · Partner program|www.shopify.com/partners
+ga|Google Analytics · Ecommerce events|developers.google.com/analytics/devguides/collection/ga4/ecommerce
+store|Apple · Buy iPhone|www.apple.com/shop/buy-iphone
+free|Dropbox · Basic|www.dropbox.com/basic
+sales|Shopify · B2B commerce|www.shopify.com/b2b
+cases|Stripe · Customer stories|stripe.com/customers
+templates|Notion · Template marketplace|www.notion.com/templates
+cart|Mailchimp · Abandoned cart emails|mailchimp.com/features/abandoned-cart/
+loyal|REI · Co-op membership|www.rei.com/membership
+plans|Dropbox · Plans|www.dropbox.com/plans
+retry|Stripe · Smart Retries|docs.stripe.com/billing/revenue-recovery/smart-retries
+refer|Dropbox · Referral program|www.dropbox.com/refer
+utm|Google Analytics · Campaign URLs|support.google.com/analytics/answer/10917952
+test|Microsoft Research · Experimentation Platform|www.microsoft.com/en-us/research/group/experimentation-platform-exp/
+connect|Mailchimp · Shopify integration|mailchimp.com/integrations/shopify/
+ops|HubSpot · Marketing Studio|www.hubspot.com/products/marketing/campaigns
+lesson|Apple · Today at Apple|www.apple.com/today/
+chips|Google · Pringles Super Bowl campaign|business.google.com/us/resources/success-stories/pringles/
+consent|Mailchimp · Marketing permissions|mailchimp.com/help/collect-consent-with-gdpr-forms/
+blaze|Stripe · Blaze customer case|stripe.com/customers/blaze-ai
+eventus|HubSpot · Eventus customer case|www.hubspot.com/case-studies/eventus?company_size=mid-market&es_p=4009555
+worn|Patagonia · Worn Wear|wornwear.patagonia.com/
+retainer|Shopify Growth Services · Retainers|growth-services.shopify.com/pages/retainer-offerings
+webinar|Shopify · Webinars|www.shopify.com/webinars
+crisis|Chipotle Newsroom · 2016 employee meeting|newsroom.chipotle.com/2016-01-19-mew-chipotle-food-safety-procedures-largely-in-place-company-will-share-learnings-from-2015-outbreaks-in-all-team-meeting
+trade|Apple · Trade In|www.apple.com/shop/trade-in

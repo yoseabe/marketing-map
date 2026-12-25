@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The map of marketing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#142f30;font:16px/1.45 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:36px 5%}header{border-top:4px solid;padding:18px 0}small,#stats{font:600 12px monospace;letter-spacing:1px}h1{font:normal clamp(38px,6vw,68px)/1.08 Georgia;margin:14px 0}p{margin:8px 0}nav{display:flex;flex-wrap:wrap;gap:8px;background:#f8f7f1;position:sticky;top:0;padding:12px 0;z-index:2;border-bottom:1px solid #bec9c3;margin-bottom:26px}
+button,input{font:inherit;color:inherit;padding:10px 15px;border:1px solid #aebfba;border-radius:6px;background:white}button{cursor:pointer;text-align:left}nav button:hover,button[aria-pressed=true]{background:#153f3d;color:white}input{flex:1;min-width:160px}#root{background:#153f3d;color:white;width:fit-content;padding:10px 28px;border-radius:6px;font-weight:bold}
+ul{list-style:none;padding:0;margin:0 0 0 22px}li{position:relative;padding:10px 0 0 28px}li:before,li:after{content:'';position:absolute;left:0;top:0;border-left:1.5px solid #88a09c;height:100%}li:last-child:before{display:none}li:after{width:28px;height:33px;border-bottom:1.5px solid #88a09c;border-radius:0 0 0 6px}
+li button{width:min(100%,470px);display:flex;align-items:center;gap:13px;font-weight:600;min-height:47px}li button:hover,li button[aria-expanded=true]{background:#ffdf80;border-color:#967222}b{font:600 13px monospace;opacity:.72}em{margin-left:auto;font:20px monospace}li li button{font-weight:500;background:#ecf1ed;width:min(100%,425px)}li li li{padding-top:14px;padding-bottom:4px}li li li:after{height:26px}li li li span{display:block;padding-left:9px}#stats{margin-bottom:20px}footer{margin-top:42px;border-top:1px solid #bcc9c3;padding-top:12px;font-size:14px}
+body.all main{max-width:none;padding:24px}body.all #tree>ul{display:grid;grid-template-columns:repeat(5,minmax(240px,1fr));gap:16px;margin:0;align-items:start}body.all #tree>ul>li{padding:0;border-top:3px solid #153f3d}body.all #tree>ul>li:after,body.all #tree>ul>li:before{display:none}body.all li button{font-size:14px;padding:8px;gap:5px;width:100%}body.all li li button[aria-expanded=true]{background:#e5eee9;border-color:#95aba4}body.all ul{margin-left:7px}body.all li{padding-left:12px}body.all li:after{width:12px}body.all li li li{font-size:13px;padding-top:6px}body.all li li li:after{height:16px}body.all #root{margin-bottom:12px}
+@media(max-width:600px){main{padding:18px 12px}ul{margin-left:10px}li{padding-left:15px}li:after{width:15px}button,input{padding:8px;font-size:14px}input{flex-basis:100%}li button{gap:7px}}
+@media print{nav,header p,footer,#stats,#root,em{display:none!important}body.all #tree>ul{display:block}body.all #tree>ul>li{break-before:page;border:0}body.all #tree>ul>li:first-child{break-before:auto}body.all main,header{padding:0}h1{font-size:24px}header{border:0}body.all li button{min-height:0;padding:3px;font-size:13px}body.all li{padding-top:4px}body.all li:after{height:15px}body.all li li li{padding-block:1px;font-size:11px}body.all li li li:after{height:9px}body.all li li{break-inside:avoid}}
+</style>
+<main><header><small>FIELD GUIDE &nbsp; / &nbsp; 01</small><h1>The map of marketing</h1><p>Open a branch to explore its topics. Open a topic to see specific decisions, methods and measures.</p></header>
+<nav><input type="search" aria-label="Search the map" placeholder="Search, e.g. pricing, video, churn"><button id="mode" aria-pressed="false">Full map</button><button id="reset">Collapse all</button><button onclick="window.print()">Print</button></nav>
+<div id="stats" aria-live="polite"></div><div id="root">Marketing</div><div id="tree"></div>
+<footer>This is a working taxonomy. Topics that overlap appear under their main use here. For example, customer interviews inform both pricing and positioning.</footer></main>
+<script type="text/plain" id="data">Market research & insight
+Market sizing | Define the category and geography / Count eligible buyers / Estimate annual spend per buyer / Separate total, reachable and realistically obtainable demand
+Customer interviews | Recruit recent buyers and nonbuyers / Reconstruct the purchase timeline / Identify triggers and alternatives / Record objections in buyers’ own words
+Quantitative research | Define a sampling frame / Pilot neutral survey questions / Segment responses by buyer type / Report sample size and uncertainty
+Competitive analysis | Compare direct competitors and substitutes / Include doing nothing / Compare pricing, features and distribution / Review reasons for wins and losses
+Demand signals | Group search queries by intent / Mine support tickets for recurring problems / Track category seasonality / Test demand with a pilot offer
+Buying journey | Map problem recognition to renewal / Identify users, approvers and blockers / Document evaluation criteria / Locate points of abandonment
+
+Strategy & positioning
+Segmentation | Group by needs or use case / Compare industry and company size / Separate first-time and repeat buyers / Check differences in willingness to pay
+Target selection | Score urgency, reachability and fit / Define the ideal customer profile / Identify disqualifying traits / Choose a first market segment
+Positioning | Name the buyer’s current alternative / Describe a meaningful difference / Connect it to an outcome / Provide evidence for the claim
+Market entry | Choose a niche or broad launch / Compare direct sales and partnerships / Select an initial region / Set pilot success criteria
+Growth strategy | Sell more to existing buyers / Reach new segments / Develop adjacent offers / Evaluate diversification risk
+Planning | Set a measurable outcome and deadline / Estimate the gap from baseline / Allocate budget by objective / Define conditions for stopping
+
+Product, price & distribution
+Product design | Prioritize the core customer problem / Define the minimum useful offer / Test a prototype with buyers / Measure time to first value
+Packaging | Bundle related capabilities / Set limits by usage or seats / Separate core features and add-ons / Compare uptake across tiers
+Pricing research | Estimate cost to serve / Compare alternatives / Interview buyers about trade-offs / Test price sensitivity
+Revenue models | One-time purchase / Subscription / Usage-based pricing / Service retainer
+Distribution | Direct online sales / Retail and marketplaces / Resellers and wholesalers / Embedded distribution through partners
+Launch management | Recruit pilot customers / Prepare demos and sales material / Coordinate release communications / Review adoption and feedback
+Service experience | Map customer handoffs / Define response standards / Train frontline teams / Check delivery against the promise
+
+Brand & communication
+Brand strategy | Define the promise / Choose brand associations / Organize master brand and sub-brands / Identify distinctive assets
+Visual identity | Logo and usage rules / Color and typography / Photography and illustration / Packaging and templates
+Verbal identity | Voice and tone / Naming conventions / Core messages by audience / Examples of preferred language
+Copywriting | Write a problem-led headline / Explain benefits with specifics / Answer the strongest objection / Make the next action clear
+Creative development | Write the creative brief / Develop alternative concepts / Storyboard key scenes / Test recall and comprehension
+Reputation | Monitor public mentions / Respond to complaints / Prepare crisis communication / Track trust and consideration
+
+Content & organic discovery
+Editorial strategy | Map topics to buyer questions / Choose formats by intent / Maintain an editorial calendar / Update outdated material
+Search engine optimization | Cluster related queries / Match page content to intent / Improve crawling and internal links / Earn relevant references / Track non-branded search clicks
+Short-form video | Open with a recognizable problem / Demonstrate one solution / Add captions and visual proof / Measure completion and qualified clicks
+Organic social | Choose platforms by audience / Publish recurring formats / Engage in relevant discussions / Track saves, replies and site visits
+Educational content | Publish practical guides / Run workshops and webinars / Build calculators or templates / Turn customer outcomes into case studies
+Community | Define a shared interest / Welcome new members / Host recurring discussions / Measure returning contributors
+
+Paid media & campaigns
+Media planning | Define reach or acquisition goals / Estimate audience size / Set budget and frequency / Choose a measurement window
+Paid search | Group keywords by intent / Exclude irrelevant searches / Match ads to landing pages / Measure cost per qualified lead
+Paid social | Choose a conversion event / Compare broad and defined audiences / Test creative variations / Watch frequency and acquisition cost
+Display and video | Select placements / Set brand safety exclusions / Cap repeat impressions / Measure incremental reach
+Offline advertising | Compare print, radio and outdoor placements / Select geographic markets / Use dedicated response paths / Compare exposed and comparison regions
+Retargeting | Define eligible visitor groups / Exclude recent converters / Sequence messages by recency / Test against a holdout group
+Campaign economics | Track spend and impressions / Calculate cost per click / Compare acquisition cost with contribution margin / Check payback time
+
+Partnerships, PR & events
+Public relations | Find a newsworthy angle / Select relevant publications / Prepare evidence and spokespeople / Track coverage and referral traffic
+Creator partnerships | Check audience overlap / Agree on deliverables and usage rights / Make sponsorship visible / Measure qualified responses
+Affiliate programs | Define eligible conversions / Set commissions / Review reversals and duplicate claims / Compare margin after payouts
+Co-marketing | Find complementary offers / Run a joint webinar / Agree on lead handling / Measure accepted opportunities
+Trade shows | Identify target attendees / Book meetings in advance / Demonstrate a concrete use case / Track follow-up meetings and sales
+Local marketing | Maintain business listings / Build local partnerships / Sponsor relevant events / Track calls and store visits
+
+Conversion & sales
+Conversion funnel | Define each stage / Count unique entrants / Calculate step conversion / Investigate the largest drop-off
+Landing pages | Match the traffic source / State the offer clearly / Show relevant proof / Remove unnecessary form fields
+E-commerce | Improve product information / Show total cost early / Simplify checkout / Measure cart abandonment and returns
+Product-led growth | Choose a trial or free tier / Guide users to a first success / Identify upgrade triggers / Measure trial-to-paid conversion
+Business sales | Select target accounts / Map decision makers / Tailor outreach to a business problem / Qualify fit, urgency and budget
+Sales support | Prepare discovery questions / Build a tailored demo / Quantify expected value / Provide references and proposal templates
+Pipeline management | Define handoff criteria / Assign follow-up owners / Record reasons for lost deals / Track win rate and sales cycle length
+
+Retention & advocacy
+Onboarding | Send a welcome sequence / Guide setup / Confirm the first successful outcome / Track activation by cohort
+Lifecycle messaging | Group customers by behavior / Trigger relevant emails or messages / Set contact limits / Track unsubscribes and repeat actions
+Customer success | Monitor usage decline / Review outcomes with customers / Resolve recurring friction / Track renewal rates
+Loyalty | Design repeat purchase incentives / Test member benefits / Measure purchase frequency / Compare incremental profit with reward cost
+Expansion | Identify unmet needs / Offer relevant add-ons / Suggest upgrades at usage limits / Track expansion revenue
+Churn and win-back | Separate voluntary and payment-related churn / Collect cancellation reasons / Test reactivation offers / Measure sustained return
+Advocacy | Ask for reviews after a successful outcome / Invite referrals / Obtain permission for case studies / Track referred customers
+
+Measurement & operations
+Measurement design | Choose a business outcome / Map leading indicators / Define metric denominators / Set reporting periods and owners
+Data collection | Name events consistently / Tag campaign links / Connect customer and transaction records / Test for missing or duplicate events
+Attribution | Compare first and last touch / Review assisted conversions / Ask customers how they found you / Separate attributed results from causal lift
+Experimentation | State a falsifiable hypothesis / Choose a primary metric and guardrails / Plan sample size and duration / Randomize groups and report uncertainty
+Customer economics | Divide acquisition spend by new customers / Estimate lifetime contribution by cohort / Calculate payback period / Compare channels on the same basis
+Marketing technology | Maintain customer records / Connect forms and email automation / Route leads to sales / Monitor failed workflows
+Governance | Document consent and preferences / Limit access to customer data / Maintain retention schedules / Review claims and creative approvals
+Team operations | Assign campaign owners / Manage production deadlines / Reconcile budget and actual spend / Record lessons after each launch
+</script>
+<script>
+const data=document.querySelector('#data').textContent.trim().split('\n\n').map(group=>{
+ const [name,...rows]=group.split('\n');return {name,children:rows.map(row=>{const [name,items]=row.split(' | ');return {name,children:items.split(' / ').map(name=>({name}))}})}
+})
+const $=s=>document.querySelector(s), field=$('input'), mode=$('#mode'), opened=new Set()
+let full=false,printing=false
+function render(){
+ const q=printing?'':field.value.trim().toLowerCase(),counts=[0,0,0]
+ document.body.classList.toggle('all',full||printing)
+ mode.textContent=full?'Tree view':'Full map';mode.setAttribute('aria-pressed',full)
+ function list(nodes,level,path,filter){
+ const ul=document.createElement('ul')
+ nodes.forEach(({name,children},i)=>{
+ const key=path+'.'+i,li=document.createElement('li'),match=!filter||name.toLowerCase().includes(q)
+ const sub=children&&list(children,level+1,key,!match)
+ if(!match&&!sub?.childElementCount)return
+ counts[level]++
+ if(children){
+ const open=printing||((full||!!q)!==opened.has(key))
+ const btn=document.createElement('button');btn.setAttribute('aria-expanded',open)
+ if(level===0){const num=document.createElement('b');num.textContent=String(i+1).padStart(2,'0');btn.append(num)}
+ const icon=document.createElement('em');icon.setAttribute('aria-hidden','true');icon.textContent=open?'−':'+'
+ btn.append(name,icon);sub.hidden=!open;li.append(btn,sub)
+ btn.onclick=()=>{opened.has(key)?opened.delete(key):opened.add(key);sub.hidden=!sub.hidden;btn.setAttribute('aria-expanded',!sub.hidden);icon.textContent=sub.hidden?'+':'−'}
+ }else{const span=document.createElement('span');span.textContent=name;li.append(span)}
+ ul.append(li)
+ });return ul
+ }
+ const result=list(data,0,'',!!q);$('#tree').replaceChildren(result);$('#stats').textContent=counts[0]?counts[0]+' BRANCHES   ·   '+counts[1]+' TOPICS   ·   '+counts[2]+' DETAILS':'No matches. Try another term.'
+}
+field.oninput=()=>{opened.clear();render();scrollTo(0,0)}
+mode.onclick=()=>{full=!full;opened.clear();render();scrollTo(0,0)}
+$('#reset').onclick=()=>{full=false;field.value='';opened.clear();render();scrollTo(0,0)}
+window.onbeforeprint=()=>{printing=true;render()};window.onafterprint=()=>{printing=false;render()};render()
+</script></html>
